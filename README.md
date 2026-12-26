@@ -1,3 +1,5 @@
+> **This repository is archived.** Development continues in [ai-lab](https://github.com/asaha-dev/ai-lab): the application is in [projects/research-landscape](https://github.com/asaha-dev/ai-lab/tree/main/projects/research-landscape), and its publication sources, HTTP client and curated-data schemas are in [packages/publications](https://github.com/asaha-dev/ai-lab/tree/main/packages/publications), [packages/datasets](https://github.com/asaha-dev/ai-lab/tree/main/packages/datasets) and [packages/industry](https://github.com/asaha-dev/ai-lab/tree/main/packages/industry).
+
 # biotech-landscape
 
 A refreshable map of how large pharmaceutical companies and AI-native biotechs are using AI: which partnerships they sign and on what terms, what compute and data they have access to, which modalities and disease areas they target, what they publish, how far their AI-derived molecules have progressed, and how regulators are responding.
